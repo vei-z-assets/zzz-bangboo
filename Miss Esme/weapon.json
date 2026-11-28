@@ -1,5 +1,5 @@
 {
-    "attribute":  "Physical",
-    "faction":  "Spook Shack",
-    "rarity":  "S"
+    "type":  "Bangboo",
+    "owner":  "Spook Shack",
+    "rarity":  5
 }

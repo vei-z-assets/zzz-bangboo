@@ -1,5 +1,5 @@
 {
-    "attribute":  "Physical",
-    "faction":  "Victoria Housekeeping",
-    "rarity":  "S"
+    "type":  "Bangboo",
+    "owner":  "Victoria Housekeeping",
+    "rarity":  5
 }

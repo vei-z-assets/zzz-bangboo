@@ -1,5 +1,5 @@
 {
-    "attribute":  "Physical",
-    "faction":  "Random Play",
-    "rarity":  "S"
+    "type":  "Bangboo",
+    "owner":  "Random Play",
+    "rarity":  5
 }

@@ -1,5 +1,5 @@
 {
-    "attribute":  "Physical",
-    "faction":  "Criminal Investigation Special Response Team",
-    "rarity":  "S"
+    "type":  "Bangboo",
+    "owner":  "Criminal Investigation Special Response Team",
+    "rarity":  5
 }

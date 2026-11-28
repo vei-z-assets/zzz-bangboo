@@ -1,5 +1,5 @@
 {
-    "attribute":  "Fire",
-    "faction":  "Defense Force",
-    "rarity":  "S"
+    "type":  "Bangboo",
+    "owner":  "Defense Force",
+    "rarity":  5
 }
